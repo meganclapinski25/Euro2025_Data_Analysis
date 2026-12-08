@@ -27,7 +27,7 @@ def plot_avg_team_compactness(
 
     fig, ax = plt.subplots(figsize=(8, 5))
     avg_team.plot(kind="barh", ax=ax, color="#2ecc71")
-    ax.set_xlabel("Avg compactness radius (m)")
+    ax.set_xlabel("Avg compactness radius (yd)")
     ax.set_title("Average Team Compactness (overall)")
     plt.tight_layout()
 
